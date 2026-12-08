@@ -1,4 +1,4 @@
-<h2 align="center">안녕하세요, conner06입니다 👋</h2>
+<h2 align="center">안녕하세요, 박민규입니다 👋</h2>
 
 <p align="center">
   한국외국어대학교 정보통신공학과 23학번 · 이중전공 BRICS(상경계열)<br/>
