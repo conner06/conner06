@@ -1,5 +1,3 @@
-<img src="https://capsule-render.vercel.app/api?type=blur&color=0:FDBA74,100:8B5CF6&height=300&section=header&text=Park%20Min%20Kyu%20%7C%20Full-stack%20x%20AI&fontSize=42&fontColor=2D3748&fontAlignY=52" alt="Header" width="100%"/>
-
 ## 안녕하세요, 기획부터 개발까지 서비스를 끝까지 만드는 박민규입니다 👋
 
 문제를 정의하는 기획에서 출발해 AI, 백엔드, 프론트엔드까지 직접 구현하며
